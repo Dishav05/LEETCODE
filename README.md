@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/Dishav05/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Dishav05/LEETCODE/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1927-sum-game](https://github.com/Dishav05/LEETCODE/tree/master/1927-sum-game) |
+| [3360-stone-removal-game](https://github.com/Dishav05/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Dishav05/LEETCODE/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Dishav05/LEETCODE/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Dishav05/LEETCODE/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Dishav05/LEETCODE/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3360-stone-removal-game](https://github.com/Dishav05/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Dishav05/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Dishav05/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Memoization
